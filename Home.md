@@ -19,4 +19,4 @@ Detailed walkthroughs on customizing layouts, adding new features, and tailoring
 How to contribute to the project, including coding standards and pull request guidelines.
 
 ## Support and Community
-Information on getting support, contributing to discussions, and joining the community.
+Information on getting support, contributing to discussions, and joining the community. dsfs df s
